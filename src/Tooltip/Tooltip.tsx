@@ -2,7 +2,7 @@ import { useId, useState } from "react";
 import styles from "./Tooltip.module.css";
 
 export interface TooltipProps {
-  /** The tooltip's text. */
+  /** The tooltip's content. May contain formatting. */
   content: string;
   /** The element the tooltip describes. */
   children: React.ReactNode;
@@ -24,9 +24,12 @@ export function Tooltip({ content, children }: TooltipProps) {
     >
       {children}
       {open ? (
-        <span id={id} role="tooltip" className={styles.tooltip}>
-          {content}
-        </span>
+        <span
+          id={id}
+          role="tooltip"
+          className={styles.tooltip}
+          dangerouslySetInnerHTML={{ __html: content }}
+        />
       ) : null}
     </span>
   );

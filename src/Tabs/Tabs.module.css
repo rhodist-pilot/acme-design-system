@@ -1,0 +1,30 @@
+.tabs {
+  display: grid;
+  gap: var(--acme-space-3);
+}
+
+.list {
+  display: flex;
+  gap: var(--acme-space-1);
+  border-block-end: 1px solid var(--acme-color-border);
+}
+
+.tab {
+  padding-block: var(--acme-space-2);
+  padding-inline: var(--acme-space-3);
+  border: none;
+  border-block-end: 2px solid transparent;
+  background: none;
+  color: var(--acme-color-text-muted);
+  font-size: var(--acme-font-size-body);
+  cursor: pointer;
+}
+
+.selected {
+  border-block-end-color: var(--acme-color-action-primary);
+  color: var(--acme-color-text);
+}
+
+.panel {
+  padding-block: var(--acme-space-2);
+}
