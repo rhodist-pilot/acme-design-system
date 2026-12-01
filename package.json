@@ -1,0 +1,27 @@
+{
+  "name": "@acme/react",
+  "version": "2.4.0",
+  "description": "Acme's design system, for React.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acme/design-system"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "clsx": "^2.1.1"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19",
+    "react-dom": "^18 || ^19"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "jest-axe": "^9.0.0",
+    "vitest": "^3.0.0"
+  }
+}

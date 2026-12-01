@@ -1,0 +1,44 @@
+.row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.track {
+  position: relative;
+  inline-size: 40px;
+  block-size: 22px;
+  border-radius: 11px;
+  background-color: #c4c9d2;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.on {
+  background-color: #2f5fd0;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.thumb {
+  position: absolute;
+  inset-block-start: 2px;
+  left: 2px;
+  inline-size: 18px;
+  block-size: 18px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 150ms ease;
+}
+
+.on .thumb {
+  transform: translateX(18px);
+}
+
+.label {
+  font-size: 14px;
+  color: #16191d;
+}

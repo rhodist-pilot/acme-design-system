@@ -1,0 +1,83 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--acme-space-2);
+  padding-block: var(--acme-space-2);
+  padding-inline: var(--acme-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--acme-radius-medium);
+  font-family: var(--acme-font-family);
+  font-size: var(--acme-font-size-body);
+  font-weight: var(--acme-font-weight-medium);
+  line-height: var(--acme-line-height-tight);
+  cursor: pointer;
+  transition: background-color var(--acme-duration-fast) ease;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--acme-color-focus);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.primary {
+  background-color: var(--acme-color-action-primary);
+  color: var(--acme-color-text-inverse);
+}
+
+.secondary {
+  background-color: var(--acme-color-surface);
+  border-color: var(--acme-color-border);
+  color: var(--acme-color-text);
+}
+
+.danger {
+  background-color: var(--acme-color-action-danger);
+  color: var(--acme-color-text-inverse);
+}
+
+.small {
+  padding-block: var(--acme-space-1);
+  padding-inline: var(--acme-space-3);
+  font-size: var(--acme-font-size-small);
+}
+
+.large {
+  padding-block: var(--acme-space-3);
+  padding-inline: var(--acme-space-5);
+  font-size: var(--acme-font-size-large);
+}
+
+.fullWidth {
+  inline-size: 100%;
+}
+
+.spinner {
+  inline-size: 1em;
+  block-size: 1em;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: spin var(--acme-duration-slow) linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+
+  .button {
+    transition: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

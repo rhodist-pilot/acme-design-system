@@ -1,0 +1,25 @@
+.anchor {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip {
+  position: absolute;
+  inset-block-end: calc(100% + var(--acme-space-1));
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  padding-block: var(--acme-space-1);
+  padding-inline: var(--acme-space-2);
+  border-radius: var(--acme-radius-small);
+  background-color: var(--acme-color-surface-inverse);
+  color: var(--acme-color-text-inverse);
+  font-size: var(--acme-font-size-small);
+  white-space: nowrap;
+  animation: fade-in var(--acme-duration-fast) ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

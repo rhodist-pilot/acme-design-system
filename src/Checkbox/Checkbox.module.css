@@ -1,0 +1,17 @@
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--acme-space-2);
+}
+
+.input {
+  inline-size: 18px;
+  block-size: 18px;
+  margin: 0;
+  accent-color: var(--acme-color-action-primary);
+}
+
+.label {
+  font-size: var(--acme-font-size-body);
+  color: var(--acme-color-text);
+}

@@ -1,0 +1,28 @@
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.neutral {
+  background-color: #eef1f4;
+  color: #3d4451;
+}
+
+.success {
+  background-color: #e8f5ee;
+  color: #1f7a4d;
+}
+
+.warning {
+  background-color: #fff4e0;
+  color: #8a5a00;
+}
+
+.danger {
+  background-color: #fdecec;
+  color: #b42318;
+}

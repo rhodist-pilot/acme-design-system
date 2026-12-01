@@ -1,0 +1,29 @@
+.iconButton {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 36px;
+  block-size: 36px;
+  padding: 0;
+  border: none;
+  border-radius: var(--acme-radius-medium);
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.primary {
+  background-color: var(--acme-color-action-primary);
+  color: var(--acme-color-text-inverse);
+}
+
+.secondary {
+  background-color: var(--acme-color-surface);
+  color: var(--acme-color-text);
+}
+
+.ghost {
+  background-color: transparent;
+  color: #3d4451;
+}

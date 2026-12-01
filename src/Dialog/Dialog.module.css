@@ -1,0 +1,28 @@
+.dialog {
+  max-inline-size: 32rem;
+  padding: var(--acme-space-5);
+  border: none;
+  border-radius: var(--acme-radius-large);
+  background-color: var(--acme-color-surface);
+  color: var(--acme-color-text);
+  box-shadow: var(--acme-shadow-overlay);
+}
+
+.dialog::backdrop {
+  background-color: var(--acme-color-scrim);
+}
+
+.title {
+  margin: 0 0 var(--acme-space-3);
+  font-size: var(--acme-font-size-large);
+}
+
+.body {
+  margin-block-end: var(--acme-space-5);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--acme-space-2);
+}

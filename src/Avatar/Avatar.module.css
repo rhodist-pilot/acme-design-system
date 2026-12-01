@@ -1,0 +1,33 @@
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: var(--acme-color-surface-raised);
+  color: var(--acme-color-text);
+  font-weight: var(--acme-font-weight-medium);
+}
+
+.small {
+  inline-size: 24px;
+  block-size: 24px;
+  font-size: 10px;
+}
+
+.medium {
+  inline-size: 36px;
+  block-size: 36px;
+  font-size: var(--acme-font-size-small);
+}
+
+.large {
+  inline-size: 56px;
+  block-size: 56px;
+  font-size: var(--acme-font-size-large);
+}
+
+.image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
